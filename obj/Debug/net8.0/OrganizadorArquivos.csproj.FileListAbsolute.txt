@@ -1,0 +1,14 @@
+C:\Projetos\OrganizadorArquivos\obj\Debug\net8.0\OrganizadorArquivos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\OrganizadorArquivos\obj\Debug\net8.0\OrganizadorArquivos.AssemblyInfoInputs.cache
+C:\Projetos\OrganizadorArquivos\obj\Debug\net8.0\OrganizadorArquivos.AssemblyInfo.cs
+C:\Projetos\OrganizadorArquivos\obj\Debug\net8.0\OrganizadorArquivos.csproj.CoreCompileInputs.cache
+C:\Projetos\OrganizadorArquivos\bin\Debug\net8.0\OrganizadorArquivos.exe
+C:\Projetos\OrganizadorArquivos\bin\Debug\net8.0\OrganizadorArquivos.deps.json
+C:\Projetos\OrganizadorArquivos\bin\Debug\net8.0\OrganizadorArquivos.runtimeconfig.json
+C:\Projetos\OrganizadorArquivos\bin\Debug\net8.0\OrganizadorArquivos.dll
+C:\Projetos\OrganizadorArquivos\bin\Debug\net8.0\OrganizadorArquivos.pdb
+C:\Projetos\OrganizadorArquivos\obj\Debug\net8.0\OrganizadorArquivos.dll
+C:\Projetos\OrganizadorArquivos\obj\Debug\net8.0\refint\OrganizadorArquivos.dll
+C:\Projetos\OrganizadorArquivos\obj\Debug\net8.0\OrganizadorArquivos.pdb
+C:\Projetos\OrganizadorArquivos\obj\Debug\net8.0\OrganizadorArquivos.genruntimeconfig.cache
+C:\Projetos\OrganizadorArquivos\obj\Debug\net8.0\ref\OrganizadorArquivos.dll
